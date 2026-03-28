@@ -34,22 +34,22 @@
             label2 = new Label();
             label3 = new Label();
             label4 = new Label();
-            textBox1 = new TextBox();
-            textBox2 = new TextBox();
-            textBox3 = new TextBox();
-            textBox4 = new TextBox();
+            txtFecha = new TextBox();
+            txtID = new TextBox();
+            txtNom = new TextBox();
+            txtAp = new TextBox();
             btnGenerar = new Button();
             btnRegrasar = new Button();
             lblTitulo = new Label();
             lblSelID = new Label();
             picFoto = new PictureBox();
-            textBox5 = new TextBox();
+            txtCorr = new TextBox();
             label5 = new Label();
-            textBox6 = new TextBox();
+            txtTel = new TextBox();
             label6 = new Label();
-            textBox7 = new TextBox();
+            txtCarr = new TextBox();
             label7 = new Label();
-            textBox8 = new TextBox();
+            txtSem = new TextBox();
             label8 = new Label();
             label9 = new Label();
             btnCerrar = new Button();
@@ -101,33 +101,33 @@
             label4.TabIndex = 4;
             label4.Text = "Apellido:";
             // 
-            // textBox1
+            // txtFecha
             // 
-            textBox1.Location = new Point(175, 118);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(125, 27);
-            textBox1.TabIndex = 5;
+            txtFecha.Location = new Point(175, 118);
+            txtFecha.Name = "txtFecha";
+            txtFecha.Size = new Size(125, 27);
+            txtFecha.TabIndex = 5;
             // 
-            // textBox2
+            // txtID
             // 
-            textBox2.Location = new Point(175, 161);
-            textBox2.Name = "textBox2";
-            textBox2.Size = new Size(125, 27);
-            textBox2.TabIndex = 6;
+            txtID.Location = new Point(175, 161);
+            txtID.Name = "txtID";
+            txtID.Size = new Size(125, 27);
+            txtID.TabIndex = 6;
             // 
-            // textBox3
+            // txtNom
             // 
-            textBox3.Location = new Point(175, 211);
-            textBox3.Name = "textBox3";
-            textBox3.Size = new Size(125, 27);
-            textBox3.TabIndex = 7;
+            txtNom.Location = new Point(175, 211);
+            txtNom.Name = "txtNom";
+            txtNom.Size = new Size(125, 27);
+            txtNom.TabIndex = 7;
             // 
-            // textBox4
+            // txtAp
             // 
-            textBox4.Location = new Point(175, 268);
-            textBox4.Name = "textBox4";
-            textBox4.Size = new Size(125, 27);
-            textBox4.TabIndex = 8;
+            txtAp.Location = new Point(175, 268);
+            txtAp.Name = "txtAp";
+            txtAp.Size = new Size(125, 27);
+            txtAp.TabIndex = 8;
             // 
             // btnGenerar
             // 
@@ -137,6 +137,7 @@
             btnGenerar.TabIndex = 9;
             btnGenerar.Text = "Generar Reporte";
             btnGenerar.UseVisualStyleBackColor = true;
+            btnGenerar.Click += btnGenerar_Click;
             // 
             // btnRegrasar
             // 
@@ -146,6 +147,7 @@
             btnRegrasar.TabIndex = 10;
             btnRegrasar.Text = "Regresar";
             btnRegrasar.UseVisualStyleBackColor = true;
+            btnRegrasar.Click += btnRegrasar_Click;
             // 
             // lblTitulo
             // 
@@ -177,12 +179,12 @@
             picFoto.TabIndex = 13;
             picFoto.TabStop = false;
             // 
-            // textBox5
+            // txtCorr
             // 
-            textBox5.Location = new Point(175, 318);
-            textBox5.Name = "textBox5";
-            textBox5.Size = new Size(125, 27);
-            textBox5.TabIndex = 15;
+            txtCorr.Location = new Point(175, 318);
+            txtCorr.Name = "txtCorr";
+            txtCorr.Size = new Size(125, 27);
+            txtCorr.TabIndex = 15;
             // 
             // label5
             // 
@@ -193,12 +195,12 @@
             label5.TabIndex = 14;
             label5.Text = "Correo:";
             // 
-            // textBox6
+            // txtTel
             // 
-            textBox6.Location = new Point(175, 376);
-            textBox6.Name = "textBox6";
-            textBox6.Size = new Size(125, 27);
-            textBox6.TabIndex = 17;
+            txtTel.Location = new Point(175, 376);
+            txtTel.Name = "txtTel";
+            txtTel.Size = new Size(125, 27);
+            txtTel.TabIndex = 17;
             // 
             // label6
             // 
@@ -209,12 +211,12 @@
             label6.TabIndex = 16;
             label6.Text = "Telefono:";
             // 
-            // textBox7
+            // txtCarr
             // 
-            textBox7.Location = new Point(175, 424);
-            textBox7.Name = "textBox7";
-            textBox7.Size = new Size(125, 27);
-            textBox7.TabIndex = 19;
+            txtCarr.Location = new Point(175, 424);
+            txtCarr.Name = "txtCarr";
+            txtCarr.Size = new Size(125, 27);
+            txtCarr.TabIndex = 19;
             // 
             // label7
             // 
@@ -225,12 +227,12 @@
             label7.TabIndex = 18;
             label7.Text = "Carrera:";
             // 
-            // textBox8
+            // txtSem
             // 
-            textBox8.Location = new Point(175, 481);
-            textBox8.Name = "textBox8";
-            textBox8.Size = new Size(125, 27);
-            textBox8.TabIndex = 21;
+            txtSem.Location = new Point(175, 481);
+            txtSem.Name = "txtSem";
+            txtSem.Size = new Size(125, 27);
+            txtSem.TabIndex = 21;
             // 
             // label8
             // 
@@ -257,6 +259,7 @@
             btnCerrar.TabIndex = 23;
             btnCerrar.Text = "Cerrar";
             btnCerrar.UseVisualStyleBackColor = true;
+            btnCerrar.Click += btnCerrar_Click;
             // 
             // Form2
             // 
@@ -266,23 +269,23 @@
             ClientSize = new Size(548, 536);
             Controls.Add(btnCerrar);
             Controls.Add(label9);
-            Controls.Add(textBox8);
+            Controls.Add(txtSem);
             Controls.Add(label8);
-            Controls.Add(textBox7);
+            Controls.Add(txtCarr);
             Controls.Add(label7);
-            Controls.Add(textBox6);
+            Controls.Add(txtTel);
             Controls.Add(label6);
-            Controls.Add(textBox5);
+            Controls.Add(txtCorr);
             Controls.Add(label5);
             Controls.Add(picFoto);
             Controls.Add(lblSelID);
             Controls.Add(lblTitulo);
             Controls.Add(btnRegrasar);
             Controls.Add(btnGenerar);
-            Controls.Add(textBox4);
-            Controls.Add(textBox3);
-            Controls.Add(textBox2);
-            Controls.Add(textBox1);
+            Controls.Add(txtAp);
+            Controls.Add(txtNom);
+            Controls.Add(txtID);
+            Controls.Add(txtFecha);
             Controls.Add(label4);
             Controls.Add(label3);
             Controls.Add(label2);
@@ -302,22 +305,22 @@
         private Label label2;
         private Label label3;
         private Label label4;
-        private TextBox textBox1;
-        private TextBox textBox2;
-        private TextBox textBox3;
-        private TextBox textBox4;
+        private TextBox txtFecha;
+        private TextBox txtID;
+        private TextBox txtNom;
+        private TextBox txtAp;
         private Button btnGenerar;
         private Button btnRegrasar;
         private Label lblTitulo;
         private Label lblSelID;
         private PictureBox picFoto;
-        private TextBox textBox5;
+        private TextBox txtCorr;
         private Label label5;
-        private TextBox textBox6;
+        private TextBox txtTel;
         private Label label6;
-        private TextBox textBox7;
+        private TextBox txtCarr;
         private Label label7;
-        private TextBox textBox8;
+        private TextBox txtSem;
         private Label label8;
         private Label label9;
         private Button btnCerrar;

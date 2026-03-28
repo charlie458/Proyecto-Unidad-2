@@ -34,14 +34,17 @@
             lblTitulo = new Label();
             lblNumFilas = new Label();
             nudFilas = new NumericUpDown();
+            btnCrear = new Button();
             ((System.ComponentModel.ISupportInitialize)dgvAlumnos).BeginInit();
             ((System.ComponentModel.ISupportInitialize)nudFilas).BeginInit();
             SuspendLayout();
             // 
             // dgvAlumnos
             // 
+            dgvAlumnos.AllowUserToAddRows = false;
+            dgvAlumnos.AllowUserToDeleteRows = false;
             dgvAlumnos.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvAlumnos.Location = new Point(65, 111);
+            dgvAlumnos.Location = new Point(65, 112);
             dgvAlumnos.Name = "dgvAlumnos";
             dgvAlumnos.RowHeadersWidth = 51;
             dgvAlumnos.Size = new Size(506, 315);
@@ -65,6 +68,7 @@
             btnCerrar.TabIndex = 2;
             btnCerrar.Text = "Cerrar";
             btnCerrar.UseVisualStyleBackColor = true;
+            btnCerrar.Click += btnCerrar_Click;
             // 
             // lblTitulo
             // 
@@ -79,7 +83,7 @@
             // lblNumFilas
             // 
             lblNumFilas.AutoSize = true;
-            lblNumFilas.Location = new Point(122, 72);
+            lblNumFilas.Location = new Point(65, 70);
             lblNumFilas.Name = "lblNumFilas";
             lblNumFilas.Size = new Size(147, 20);
             lblNumFilas.TabIndex = 4;
@@ -87,7 +91,7 @@
             // 
             // nudFilas
             // 
-            nudFilas.Location = new Point(310, 70);
+            nudFilas.Location = new Point(233, 68);
             nudFilas.Maximum = new decimal(new int[] { 50, 0, 0, 0 });
             nudFilas.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
             nudFilas.Name = "nudFilas";
@@ -95,12 +99,23 @@
             nudFilas.TabIndex = 5;
             nudFilas.Value = new decimal(new int[] { 1, 0, 0, 0 });
             // 
+            // btnCrear
+            // 
+            btnCrear.Location = new Point(455, 66);
+            btnCrear.Name = "btnCrear";
+            btnCrear.Size = new Size(94, 29);
+            btnCrear.TabIndex = 6;
+            btnCrear.Text = "Crear tabla";
+            btnCrear.UseVisualStyleBackColor = true;
+            btnCrear.Click += btnCrear_Click;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.AliceBlue;
             ClientSize = new Size(693, 533);
+            Controls.Add(btnCrear);
             Controls.Add(nudFilas);
             Controls.Add(lblNumFilas);
             Controls.Add(lblTitulo);
@@ -123,5 +138,6 @@
         private Label lblTitulo;
         private Label lblNumFilas;
         private NumericUpDown nudFilas;
+        private Button btnCrear;
     }
 }
